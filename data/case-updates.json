@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T20:03:48.352Z",
+  "lastUpdated": "2026-12-02T03:06:23.934Z",
   "source": "CourtListener REST API v4",
   "failed_count": 0,
   "total": 42,
@@ -233,17 +233,17 @@
       "courtlistener_url": "https://www.courtlistener.com/docket/72071916/doe-v-trump/",
       "recent_entries": [
         {
-          "date_filed": "2026-02-11",
-          "entry_number": null,
-          "description": ""
-        },
-        {
           "date_filed": "2026-02-12",
           "entry_number": null,
           "description": ""
         },
         {
-          "date_filed": "2026-05-28",
+          "date_filed": "2026-02-02",
+          "entry_number": null,
+          "description": ""
+        },
+        {
+          "date_filed": "2026-02-09",
           "entry_number": null,
           "description": ""
         }
@@ -370,21 +370,21 @@
       "relief": null,
       "plaintiffs": 1,
       "notable": true,
-      "courtlistener_url": "https://www.courtlistener.com/docket/74839010/carlos-rangel-v-federal-express-corporation/",
+      "courtlistener_url": "https://www.courtlistener.com/docket/75273591/hannaouy-v-dignity-health/",
       "recent_entries": [
         {
-          "date_filed": "2026-10-06",
-          "entry_number": null,
+          "date_filed": "2026-12-01",
+          "entry_number": 5,
           "description": ""
         },
         {
-          "date_filed": "2026-11-05",
-          "entry_number": 9,
+          "date_filed": "2026-12-01",
+          "entry_number": 4,
           "description": ""
         },
         {
-          "date_filed": "2026-09-28",
-          "entry_number": 7,
+          "date_filed": "2026-12-01",
+          "entry_number": 3,
           "description": ""
         }
       ]
@@ -583,17 +583,17 @@
       "courtlistener_url": "https://www.courtlistener.com/docket/72122041/jane-doe-1-v-united-states-department-of-homeland-security/",
       "recent_entries": [
         {
-          "date_filed": "2026-11-13",
-          "entry_number": null,
-          "description": ""
-        },
-        {
           "date_filed": "2026-01-14",
           "entry_number": null,
           "description": ""
         },
         {
-          "date_filed": "2026-10-28",
+          "date_filed": "2026-10-22",
+          "entry_number": null,
+          "description": ""
+        },
+        {
+          "date_filed": "2026-01-08",
           "entry_number": null,
           "description": ""
         }
