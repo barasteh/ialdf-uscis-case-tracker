@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-04T15:45:14.067Z",
+  "lastUpdated": "2026-12-05T16:34:44.482Z",
   "source": "CourtListener REST API v4",
-  "failed_count": 0,
+  "failed_count": 1,
   "total": 42,
   "cases": [
     {
@@ -373,6 +373,11 @@
       "courtlistener_url": "https://www.courtlistener.com/docket/75273591/hannaouy-v-dignity-health/",
       "recent_entries": [
         {
+          "date_filed": "2026-12-04",
+          "entry_number": 6,
+          "description": ""
+        },
+        {
           "date_filed": "2026-12-01",
           "entry_number": 5,
           "description": ""
@@ -380,11 +385,6 @@
         {
           "date_filed": "2026-12-01",
           "entry_number": 4,
-          "description": ""
-        },
-        {
-          "date_filed": "2026-12-01",
-          "entry_number": 3,
           "description": ""
         }
       ]
@@ -553,14 +553,14 @@
           "description": ""
         },
         {
-          "date_filed": "2026-10-21",
+          "date_filed": "2026-07-06",
           "entry_number": null,
           "description": ""
         },
         {
-          "date_filed": "2026-08-07",
+          "date_filed": "2026-10-26",
           "entry_number": null,
-          "description": "***Party Khalid Mohamed Ahmed terminated pursuant to NOTICE of Voluntary Dismissal of Party 28 .(eluce, )"
+          "description": ""
         }
       ]
     },
@@ -953,36 +953,11 @@
       "id": 28,
       "name": "Ortega Cortez v. Edlow",
       "court": "flsd",
-      "docket": "1:26-cv-20813",
+      "docket_number": "1:26-cv-20813",
       "status": "PENDING",
-      "statusDetail": "",
       "stage": "Emergency relief briefing",
       "category": "Multiple",
-      "orderDate": null,
-      "filingDate": "Feb 6, 2026",
-      "hearingDate": null,
-      "summary": "",
-      "relief": null,
-      "plaintiffs": null,
-      "notable": false,
-      "courtlistener_url": "https://www.courtlistener.com/docket/72244766/ortega-cortez-v-edlow/",
-      "recent_entries": [
-        {
-          "date_filed": "2026-02-23",
-          "entry_number": null,
-          "description": ""
-        },
-        {
-          "date_filed": "2026-02-25",
-          "entry_number": null,
-          "description": "Set Deadlines as to DE 7 Plaintiff's MOTION for Preliminary Injunction . Responses due by 3/2/2026. Replies due by 3/6/2026. Per DE 11 . (cwc)"
-        },
-        {
-          "date_filed": "2026-02-25",
-          "entry_number": null,
-          "description": ""
-        }
-      ]
+      "filingDate": "Feb 6, 2026"
     },
     {
       "id": 29,
