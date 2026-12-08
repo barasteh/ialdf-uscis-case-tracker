@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T20:08:47.934Z",
+  "lastUpdated": "2026-12-08T19:12:01.479Z",
   "source": "CourtListener REST API v4",
   "failed_count": 0,
   "total": 42,
@@ -513,17 +513,17 @@
       "courtlistener_url": "https://www.courtlistener.com/docket/72095863/gharibi-v-edlow/",
       "recent_entries": [
         {
-          "date_filed": "2025-12-31",
-          "entry_number": null,
-          "description": "RECEIPT number ACAEDC-12715087 for the filing fee in the amount of $405.00 paid on 12/31/2025 by Curtis Lee Morrison. (Deputy Clerk CRM)"
-        },
-        {
-          "date_filed": "2026-04-22",
+          "date_filed": "2026-04-23",
           "entry_number": null,
           "description": ""
         },
         {
-          "date_filed": "2026-09-16",
+          "date_filed": "2026-07-07",
+          "entry_number": null,
+          "description": ""
+        },
+        {
+          "date_filed": "2026-03-09",
           "entry_number": null,
           "description": ""
         }
@@ -1071,7 +1071,23 @@
       "plaintiffs": null,
       "notable": false,
       "courtlistener_url": "https://www.courtlistener.com/docket/72358654/awadelkarim-v-us-citizenship-and-immigration-services-director-of/",
-      "recent_entries": []
+      "recent_entries": [
+        {
+          "date_filed": "2026-03-04",
+          "entry_number": null,
+          "description": ""
+        },
+        {
+          "date_filed": "2026-03-04",
+          "entry_number": null,
+          "description": "A United States Magistrate Judge of this Court is available to conduct all proceedings in this civil action in accordance with 28 U.S.C. 636c and FRCP 73. The Notice, Consent, and Reference of a Civil Action to a Magistrate Judge form is available for download at http://www.mied.uscourts.gov (MChr)"
+        },
+        {
+          "date_filed": "2026-07-23",
+          "entry_number": null,
+          "description": ""
+        }
+      ]
     },
     {
       "id": 32,
