@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-09T21:39:30.689Z",
+  "lastUpdated": "2026-12-10T23:28:54.485Z",
   "source": "CourtListener REST API v4",
-  "failed_count": 0,
+  "failed_count": 1,
   "total": 42,
   "cases": [
     {
@@ -553,14 +553,14 @@
           "description": ""
         },
         {
-          "date_filed": "2026-07-06",
+          "date_filed": "2026-10-26",
           "entry_number": null,
           "description": ""
         },
         {
-          "date_filed": "2026-10-26",
+          "date_filed": "2026-08-07",
           "entry_number": null,
-          "description": ""
+          "description": "***Party Khalid Mohamed Ahmed terminated pursuant to NOTICE of Voluntary Dismissal of Party 28 .(eluce, )"
         }
       ]
     },
@@ -583,17 +583,17 @@
       "courtlistener_url": "https://www.courtlistener.com/docket/72122041/jane-doe-1-v-united-states-department-of-homeland-security/",
       "recent_entries": [
         {
-          "date_filed": "2026-04-24",
+          "date_filed": "2026-01-08",
           "entry_number": null,
           "description": ""
         },
         {
-          "date_filed": "2026-01-14",
+          "date_filed": "2026-06-26",
           "entry_number": null,
           "description": ""
         },
         {
-          "date_filed": "2026-10-28",
+          "date_filed": "2026-11-10",
           "entry_number": null,
           "description": ""
         }
@@ -1303,36 +1303,11 @@
       "id": 38,
       "name": "Doe v. USCIS (W.D. Wash.)",
       "court": "wawd",
-      "docket": "2:26-cv-00290",
+      "docket_number": "2:26-cv-00290",
       "status": "PENDING",
-      "statusDetail": "",
       "stage": "Awaiting response",
       "category": "Multiple",
-      "orderDate": null,
-      "filingDate": "Jan 26, 2026",
-      "hearingDate": null,
-      "summary": "",
-      "relief": null,
-      "plaintiffs": null,
-      "notable": false,
-      "courtlistener_url": "https://www.courtlistener.com/docket/72189963/doe-v-united-states-citizenship-and-immigration-services/",
-      "recent_entries": [
-        {
-          "date_filed": "2026-01-27",
-          "entry_number": null,
-          "description": ""
-        },
-        {
-          "date_filed": "2026-02-25",
-          "entry_number": null,
-          "description": ""
-        },
-        {
-          "date_filed": "2026-02-02",
-          "entry_number": null,
-          "description": ""
-        }
-      ]
+      "filingDate": "Jan 26, 2026"
     },
     {
       "id": 39,
