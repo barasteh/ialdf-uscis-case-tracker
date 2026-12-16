@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T02:26:10.876Z",
+  "lastUpdated": "2026-12-16T03:16:34.212Z",
   "source": "CourtListener REST API v4",
   "failed_count": 0,
   "total": 42,
@@ -548,19 +548,19 @@
       "courtlistener_url": "https://www.courtlistener.com/docket/73134936/ahmadi-v-department-of-homeland-security/",
       "recent_entries": [
         {
+          "date_filed": "2026-12-04",
+          "entry_number": null,
+          "description": ""
+        },
+        {
           "date_filed": "2026-07-06",
           "entry_number": null,
           "description": ""
         },
         {
-          "date_filed": "2026-10-26",
+          "date_filed": "2026-09-09",
           "entry_number": null,
           "description": ""
-        },
-        {
-          "date_filed": "2026-08-07",
-          "entry_number": null,
-          "description": "***Party Khalid Mohamed Ahmed terminated pursuant to NOTICE of Voluntary Dismissal of Party 28 .(eluce, )"
         }
       ]
     },
@@ -763,12 +763,12 @@
           "description": ""
         },
         {
-          "date_filed": "2026-06-17",
+          "date_filed": "2026-10-01",
           "entry_number": null,
           "description": ""
         },
         {
-          "date_filed": "2026-08-18",
+          "date_filed": "2026-07-14",
           "entry_number": null,
           "description": ""
         }
@@ -1108,12 +1108,12 @@
       "courtlistener_url": "https://www.courtlistener.com/docket/73180196/shahi-v-edlow/",
       "recent_entries": [
         {
-          "date_filed": "2026-05-04",
+          "date_filed": "2026-07-09",
           "entry_number": null,
           "description": ""
         },
         {
-          "date_filed": "2026-04-13",
+          "date_filed": "2026-05-04",
           "entry_number": null,
           "description": ""
         },
@@ -1350,8 +1350,13 @@
       "relief": null,
       "plaintiffs": null,
       "notable": false,
-      "courtlistener_url": "https://www.courtlistener.com/docket/73306500/raji-v-department-of-homeland-security/",
+      "courtlistener_url": "https://www.courtlistener.com/docket/73306500/fardin-v-department-of-homeland-security/",
       "recent_entries": [
+        {
+          "date_filed": "2026-12-14",
+          "entry_number": 41,
+          "description": "MEMORANDUM OPINION.  Signed by Chief Judge George Levi Russell, III on 12/14/2026. (kb3s, Deputy Clerk)"
+        },
         {
           "date_filed": "2026-05-06",
           "entry_number": 4,
@@ -1361,11 +1366,6 @@
           "date_filed": "2026-05-07",
           "entry_number": 3,
           "description": "Summons Issued 60 days as to Department of Homeland Security,, United States Citizenship and Immigration Services, U.S. Attorney and U.S. Attorney General (Attachments: # 1 Summons, # 2 Summons, # 3 Summons)(kb3s, Deputy Clerk) (Entered: 05/07/2026)"
-        },
-        {
-          "date_filed": "2026-05-06",
-          "entry_number": 2,
-          "description": "MOTION for Leave to File Excess Pages for Complaint by Moujab Choukeife, Yao Koffi, Zainab Kehinde Raji, Abdalrhman Ahmed Dogorshom Abdalla, Abdulaziz Abdullah A Ahmed, Mahyar Alinejad, Saeed Arasteh, Siavash Asadian, Kamiar Asgari, Htet Thadar Aung, Mehrnaz Azarian, Mohsen Homes Babaee, Sina Bahraminejad, Fatemeh Bakhshalizadeh, Abdullah Hasan Balbaid, Pedram Bazrafshan, Amirhosein Begmohammadi, Ramin Safarpour Behbahani, Rafael Cardenas Castillo, David Cookey-Gam, Fahimeh Dehghandehnavi, Ayodeji Olutosin Ejiade, Emadeldeen M Ahmed Elgwairi, Mohammed Elnur, Chidera Duanne Anita Eluwa, Fakhreddin Emami, Hadi Esfandi, Saeedeh Ezzati, Motahareh Shafiei Fard, Ganjkhanloo Fardin, Khalil Fayad, Adithan Ganesh, Mehran Ganji, Arshia Gharagozlou, Veronica Astrid Moreno Gomez, Navid Haddad, Mohammad Jabbari Hagh, Farnaz Fahimi Hanzaei, Poya Harirchi, Alireza Hosseini, Ali Jahanaray, Mohammad Mussadiq Jalalzai, Sara Kamali, Farshid Kassaei, Farzaneh Khalili, Babak Esmaeili Kojabadi, Rossmary Del Valle Marquez Lameda, Livesay Bernadet Luwaile, Mohammad Reza Lavaei Mashhadi, Pedram Mohajeransari, Yassin Mahmoud Mohamed, Seyed Pedrum Jalali Mosallam, Tatenda Andrew Mudyanadzo, Samira Naeem, Hanieh Najafi, Zahra Nazarimehrvarani, Savalan Naser Neisary, Mehran Nadjarbashi Noghani, Mohsen Alizadeh Noghani, Eseoghene Obaruvwe, Eniola Zainab Otukoya, Ali Sattari Pirsoltan, Arya Pourtabatabaie, Jaime Jesus Rodriguez Quinones, Hadi Rahmati, Mahkameh Rasouli, Seyedsajjad Abdollahpour Razkenari, Jesus Daniel Salazar Rodriguez, Iman Sadri, Daniel Salami, Amir Salarpour, Mohammad Faraz Samavat, Pouria Sanjari, Hakeem Sanusi, Ahmad Sarlak, Wartburg Theological Seminary, Samin Semsar, Sara Shafieian, Negin Shamshiri, Bahareh Tajdini, Hossein Moradi Talkhouncheh, Adib Manzari Tavakoli, Sewanu Anjolaoluwa Toyon, Alejandra Carolina Uptain, Joel Prez Vargas, Alireza Aminoroaya Yamini, Fatemeh Yousefian, Somayeh Zeinalilathori(Kuck, Charles) (Entered: 05/06/2026)"
         }
       ]
     },
