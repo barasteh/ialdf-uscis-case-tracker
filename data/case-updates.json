@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T03:16:34.212Z",
+  "lastUpdated": "2026-12-17T13:54:43.134Z",
   "source": "CourtListener REST API v4",
   "failed_count": 0,
   "total": 42,
@@ -233,17 +233,17 @@
       "courtlistener_url": "https://www.courtlistener.com/docket/72071916/doe-v-trump/",
       "recent_entries": [
         {
+          "date_filed": "2026-02-11",
+          "entry_number": null,
+          "description": ""
+        },
+        {
           "date_filed": "2026-02-12",
           "entry_number": null,
           "description": ""
         },
         {
-          "date_filed": "2026-02-02",
-          "entry_number": null,
-          "description": ""
-        },
-        {
-          "date_filed": "2026-02-09",
+          "date_filed": "2026-05-28",
           "entry_number": null,
           "description": ""
         }
