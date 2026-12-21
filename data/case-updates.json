@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T13:02:09.190Z",
+  "lastUpdated": "2026-12-21T15:59:07.345Z",
   "source": "CourtListener REST API v4",
   "failed_count": 0,
   "total": 42,
@@ -513,7 +513,7 @@
       "courtlistener_url": "https://www.courtlistener.com/docket/72095863/gharibi-v-edlow/",
       "recent_entries": [
         {
-          "date_filed": "2026-04-23",
+          "date_filed": "2026-04-24",
           "entry_number": null,
           "description": ""
         },
