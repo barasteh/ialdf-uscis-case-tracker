@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-29T16:21:40.111Z",
+  "lastUpdated": "2026-12-30T16:13:26.092Z",
   "source": "CourtListener REST API v4",
-  "failed_count": 0,
+  "failed_count": 1,
   "total": 42,
   "cases": [
     {
@@ -1093,36 +1093,11 @@
       "id": 32,
       "name": "Shahi v. Edlow",
       "court": "cand",
-      "docket": "5:26-cv-03113",
+      "docket_number": "5:26-cv-03113",
       "status": "PENDING",
-      "statusDetail": "",
       "stage": "Motion pending",
       "category": "Multiple",
-      "orderDate": null,
-      "filingDate": "Apr 12, 2026",
-      "hearingDate": null,
-      "summary": "",
-      "relief": null,
-      "plaintiffs": null,
-      "notable": false,
-      "courtlistener_url": "https://www.courtlistener.com/docket/73180196/shahi-v-edlow/",
-      "recent_entries": [
-        {
-          "date_filed": "2026-07-09",
-          "entry_number": null,
-          "description": ""
-        },
-        {
-          "date_filed": "2026-04-23",
-          "entry_number": null,
-          "description": ""
-        },
-        {
-          "date_filed": "2026-04-30",
-          "entry_number": null,
-          "description": ""
-        }
-      ]
+      "filingDate": "Apr 12, 2026"
     },
     {
       "id": 33,
