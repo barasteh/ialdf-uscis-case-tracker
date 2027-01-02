@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T15:55:16.857Z",
+  "lastUpdated": "2027-01-02T14:57:16.100Z",
   "source": "CourtListener REST API v4",
   "failed_count": 0,
   "total": 42,
@@ -1421,7 +1421,23 @@
       "plaintiffs": null,
       "notable": false,
       "courtlistener_url": "https://www.courtlistener.com/docket/73294391/hedayati-v-edlow/",
-      "recent_entries": []
+      "recent_entries": [
+        {
+          "date_filed": "2026-05-05",
+          "entry_number": null,
+          "description": ""
+        },
+        {
+          "date_filed": "2026-05-06",
+          "entry_number": null,
+          "description": ""
+        },
+        {
+          "date_filed": "2026-06-30",
+          "entry_number": null,
+          "description": ""
+        }
+      ]
     },
     {
       "id": 42,
